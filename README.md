@@ -4,7 +4,7 @@
 
 [Notebook](selectivity.ipynb) · [Source data](observations.csv) · [Metrology recommendation](metrology.md) · [Research brief](research-brief.md)
 
-## What the paper measured
+## Composition measurements and selectivity
 
 Li et al. [1, Fig. 3b–c] define selectivity as
 
@@ -18,7 +18,7 @@ On separate F-SAM-modified Si witnesses [1, Fig. 1d–e], the Al/(Al + Si) XPS r
 
 **Figure 1.** Panel A shows measurements and descriptive fits. Bars indicate estimated graphical reading uncertainty for the three visually extracted points. Panels B–D use assumed populations independent of the fit parameters. Equivalent thickness is deposited volume divided by projected area, expressed in picometers. Local island diameters are in nanometers.
 
-## What the curve can distinguish
+## Sensitivity to the activation window
 
 Two assumed activation windows, after cycles 11–19 or 22–24, were compared using identical two-parameter saturating response functions. Each cohort grows with its age. The response scale combines site density, growth and instrumental sensitivity. Only four quantitative observations were available. The 10-cycle nondetect was excluded from the loss.
 
@@ -29,7 +29,7 @@ Two assumed activation windows, after cycles 11–19 or 22–24, were compared u
 
 The late schedule underpredicts the 25-cycle observation by 8.82 percentage points. Its RMSE exceeds the early result by 1.78–3.25 points across eight combinations of ±3 percentage-point shifts at 50, 75 and 100 cycles. Both fits underestimate the final signal. The comparison favors the early window under the assumed response law. It cannot establish nucleation timing independently of that law or determine island density.
 
-## What equal volume can conceal
+## Island density at fixed deposited volume
 
 The synthetic calculation assumes hemispheres with diameter increasing by 2 nm per cycle after activation. Density times mean cubed diameter fixes the volume per area. Solving for the late density at cycle 30 gives the following results.
 
