@@ -25,3 +25,5 @@ The patterned comparison implies composition ratios of approximately 0.226 and 0
 
 1. C. Li et al., [Burst Nucleation in Area-Selective Atomic Layer Deposition](https://doi.org/10.1021/acsami.5c07184), *ACS Applied Materials & Interfaces* **17**, 43777–43785 (2025). See Results and Discussion around Figs. 1–3.
 2. [Supporting information](https://doi.org/10.1021/acsami.5c07184.s001), Fig. S4, p. S5.
+
+<!-- Research brief on selectivity and sparse defect detection. -->
