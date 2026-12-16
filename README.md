@@ -63,3 +63,5 @@ The runner validates and executes the notebook and refreshes the figure and four
 2. Li et al. [Supporting information](https://doi.org/10.1021/acsami.5c07184.s001), Fig. S4, p. S5.
 
 The [MIT license](LICENSE) covers the original code and project materials. The source article and supporting information remain subject to their respective terms.
+
+<!-- Summary of area-selective ALD composition and defect metrology. -->
