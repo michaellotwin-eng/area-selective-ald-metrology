@@ -1,0 +1,14 @@
+figure,sample,state,cycles,metric,unit,value,qualifier,read_halfwidth,source
+1d,F-SAM Si,before,10,Al/(Al+Si),%,,ND,,text and marker
+1d,F-SAM Si,before,25,Al/(Al+Si),%,13.1,reported,,adjacent text
+1d,F-SAM Si,before,50,Al/(Al+Si),%,48,approx,3,blue marker
+1d,F-SAM Si,before,75,Al/(Al+Si),%,71,approx,3,blue marker
+1d,F-SAM Si,before,100,Al/(Al+Si),%,95,approx,3,blue marker
+1e,F-SAM Si,after,25,Al/(Al+Si),%,0.1,less_than,,text detection bound
+1e,F-SAM Si,after,40,Al/(Al+Si),%,1.21,reported,,adjacent text
+3b,F-SAM Cu/SiO2,before,20,selectivity,%,95.5,reported,,adjacent text
+3b,F-SAM Cu/SiO2,before,30,selectivity,%,63.2,reported,,adjacent text
+3c,F-SAM Cu/SiO2,after,30,selectivity,%,99.9,reported,,adjacent text
+S4,F-SAM Si,after,30,thickness,nm,0,near_baseline,0.15,blue marker
+S4,F-SAM Si,after,40,thickness,nm,0.1,approx,0.15,blue marker
+S4,F-SAM Si,after,50,thickness,nm,0.6,approx,0.15,blue marker
